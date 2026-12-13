@@ -1,0 +1,12 @@
+{
+  "model": "BAAI/bge-reranker-v2-m3",
+  "max_length": 192,
+  "rows": 3241272,
+  "seconds": 2435.9529495000024,
+  "first_search_id": "00002aa233ccda84a6d604b9",
+  "first_item_id": "05b03bcb10d895e6e7a6142f",
+  "last_search_id": "ffffe67b35aead0aababa310",
+  "last_item_id": "f71b2ab7ef1981fdfe17ab89",
+  "mean": -0.571039617061615,
+  "std": 4.593994140625
+}

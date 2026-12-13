@@ -1,0 +1,80 @@
+{
+  "A": {
+    "n_train_titles": 1965827,
+    "min_df": 2,
+    "avg_title_tokens": 4.939668648360207,
+    "word_vocab": 757071,
+    "word_unigram_vocab": 146286,
+    "char_vocab": 1898594,
+    "char_vocab_before_min_df": 3236464,
+    "word_one_char_total": 71,
+    "word_one_char_kept": 68,
+    "word_digit_token_total": 18057,
+    "word_digit_token_kept": 6736,
+    "word_matrix_bytes": 213435544,
+    "bm25_matrix_bytes": 135771784,
+    "char_matrix_bytes": 1979371328,
+    "fit_seconds": 67.74383829999715,
+    "seconds": 273.0572594999685,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "train_corr": {
+      "word_tfidf__token_overlap": 0.779598988949182,
+      "word_tfidf__char_overlap": 0.662229932684948,
+      "bm25__token_overlap": 0.730640262382498,
+      "bm25__char_overlap": 0.6543702092115254,
+      "char_tfidf__token_overlap": 0.7501377854527821,
+      "char_tfidf__char_overlap": 0.7867288483750748
+    },
+    "ce_bm25_corr": 0.617950151018104,
+    "ce_token_corr": 0.61568652135028,
+    "val_seconds": 48.05077619996155,
+    "val_corr": {
+      "word_tfidf__token_overlap": 0.7759603893987095,
+      "word_tfidf__char_overlap": 0.6395692927789938,
+      "bm25__token_overlap": 0.7034509394083046,
+      "bm25__char_overlap": 0.6285532946727652,
+      "char_tfidf__token_overlap": 0.7456215256709249,
+      "char_tfidf__char_overlap": 0.7815735420396069
+    }
+  },
+  "B": {
+    "n_train_titles": 2594461,
+    "min_df": 2,
+    "avg_title_tokens": 4.951740650562872,
+    "word_vocab": 948149,
+    "word_unigram_vocab": 174036,
+    "char_vocab": 2222835,
+    "char_vocab_before_min_df": 3735673,
+    "word_one_char_total": 71,
+    "word_one_char_kept": 68,
+    "word_digit_token_total": 22530,
+    "word_digit_token_kept": 8384,
+    "word_matrix_bytes": 283884232,
+    "bm25_matrix_bytes": 179843824,
+    "char_matrix_bytes": 2620600864,
+    "fit_seconds": 82.14019180001924,
+    "seconds": 354.63421990006464,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "train_corr": {
+      "word_tfidf__token_overlap": 0.7788386074205793,
+      "word_tfidf__char_overlap": 0.660256766485043,
+      "bm25__token_overlap": 0.7262707699323067,
+      "bm25__char_overlap": 0.6487995130382727,
+      "char_tfidf__token_overlap": 0.748806474981183,
+      "char_tfidf__char_overlap": 0.7858458215250973
+    },
+    "ce_bm25_corr": 0.6215208999670138,
+    "ce_token_corr": 0.6147396308197355,
+    "val_seconds": 48.91324140003417,
+    "val_corr": {
+      "word_tfidf__token_overlap": 0.7844467557822513,
+      "word_tfidf__char_overlap": 0.6446069336080945,
+      "bm25__token_overlap": 0.7182373779581411,
+      "bm25__char_overlap": 0.6387019979432137,
+      "char_tfidf__token_overlap": 0.7445507082700029,
+      "char_tfidf__char_overlap": 0.7861732306252317
+    }
+  }
+}

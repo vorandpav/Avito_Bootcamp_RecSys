@@ -1,0 +1,15 @@
+{
+  "model": "BAAI/bge-reranker-v2-m3",
+  "score_seconds": 378.0030433999491,
+  "top_k": 50,
+  "weights": {
+    "blend25": [
+      0.75,
+      0.25
+    ],
+    "blend50": [
+      0.5,
+      0.5
+    ]
+  }
+}

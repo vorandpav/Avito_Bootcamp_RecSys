@@ -1,0 +1,9 @@
+column,window,rows,unseen_rows,na_rows,unseen_ids,seen_ids,searches,searches_with_unseen
+location_id,day3_vs_d0_2,628634,0.028593744531794335,0.0,156,1062,18301,536
+location_id,day4_vs_d0_3,646811,0.02500112088384397,0.0,114,1218,19084,464
+location_id,test_vs_d0_4,979632,0.024729694415862282,0.0,271,1332,29368,737
+location_id,test_vs_d0_3,979632,0.02715509497443938,0.0,292,1218,29368,805
+category,day3_vs_d0_2,628634,0.0,0.0,0,42,18301,0
+category,day4_vs_d0_3,646811,0.0,0.0,0,42,19084,0
+category,test_vs_d0_4,979632,0.0,0.0,0,42,29368,0
+category,test_vs_d0_3,979632,0.0,0.0,0,42,29368,0

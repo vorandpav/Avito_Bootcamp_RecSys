@@ -1,0 +1,244 @@
+{
+  "train_columns": [
+    "search_id",
+    "item_id",
+    "day",
+    "pctr",
+    "price",
+    "item_age_days",
+    "category",
+    "location_id",
+    "query",
+    "title",
+    "user_known",
+    "user_history_present",
+    "user_views_7d",
+    "user_item_views_7d",
+    "user_logcat_views_7d",
+    "user_item_hours_since_view",
+    "user_logcat_view_share_7d",
+    "user_logcat_hours_since_view",
+    "user_logcat_median_view_price_7d",
+    "price_vs_user_logcat_median_7d",
+    "target"
+  ],
+  "test_columns": [
+    "search_id",
+    "item_id",
+    "day",
+    "pctr",
+    "price",
+    "item_age_days",
+    "category",
+    "location_id",
+    "query",
+    "title",
+    "user_known",
+    "user_history_present",
+    "user_views_7d",
+    "user_item_views_7d",
+    "user_logcat_views_7d",
+    "user_item_hours_since_view",
+    "user_logcat_view_share_7d",
+    "user_logcat_hours_since_view",
+    "user_logcat_median_view_price_7d",
+    "price_vs_user_logcat_median_7d"
+  ],
+  "train_days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "test_days": [
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "binary": {
+    "d0_4": {
+      "rows": 3241272,
+      "known": 0.7915842915991006,
+      "history": 0.7420703970539961,
+      "known_na": 1.018118812614307e-05,
+      "history_na": 1.018118812614307e-05
+    },
+    "d3": {
+      "rows": 628634,
+      "known": 0.7860997018933116,
+      "history": 0.7365653146345886,
+      "known_na": 3.1815014778074364e-06,
+      "history_na": 3.1815014778074364e-06
+    },
+    "d4": {
+      "rows": 646811,
+      "known": 0.7984032429875187,
+      "history": 0.7517188173979725,
+      "known_na": 6.184186725333985e-06,
+      "history_na": 6.184186725333985e-06
+    },
+    "d8_12": {
+      "rows": 979632,
+      "known": 0.8692457984222647,
+      "history": 0.7723747284694661,
+      "known_na": 0.0,
+      "history_na": 0.0
+    }
+  },
+  "ce_alignment": {
+    "rows_match": 1,
+    "logit_rows": 3241272,
+    "train_rows": 3241272,
+    "first_search_ok": true,
+    "first_item_ok": true,
+    "last_search_ok": true,
+    "last_item_ok": true,
+    "finite": true
+  },
+  "overlap": {
+    "train_searches": 95040,
+    "test_searches": 29368,
+    "search_overlap": 0,
+    "train_items": 2549855,
+    "test_items": 875823,
+    "item_overlap": 88236,
+    "test_items_seen_in_train": 0.10074638368711486
+  },
+  "sample_submission": {
+    "test_rows": 979632,
+    "sample_rows": 979632,
+    "sample_columns": [
+      "search_id",
+      "item_id",
+      "score"
+    ],
+    "unmatched": 0,
+    "test_dup_pairs": 0,
+    "sample_dup_pairs": 0
+  },
+  "group_shift": [
+    {
+      "groups": 42,
+      "column": "category",
+      "history_wmean": 0.023755997600810635,
+      "history_p50_abs": 0.03721874947133563,
+      "history_p90_abs": 0.16727718225029184,
+      "known_wmean": 0.07177939031541851,
+      "known_p50_abs": 0.07831302103242294,
+      "known_p90_abs": 0.20977473126485793,
+      "pctr_p50_wmean": 0.0027960472248762668,
+      "pctr_p50_p50_abs": 0.005505000000000003,
+      "pctr_p50_p90_abs": 0.011753500000000002,
+      "views_p50_wmean": -25.597081352997854,
+      "views_p50_p50_abs": 14.5,
+      "views_p50_p90_abs": 43.9,
+      "hours_miss_wmean": 0.013018587090513787,
+      "hours_miss_p50_abs": 0.05443649643273102,
+      "hours_miss_p90_abs": 0.1395042038996832,
+      "gap_miss_wmean": 0.012119120299408466,
+      "gap_miss_p50_abs": 0.05670590994031294,
+      "gap_miss_p90_abs": 0.13939311993238118,
+      "gap_p50_wmean": 0.009541300708250964,
+      "gap_p50_p50_abs": 0.1664354772937861,
+      "gap_p50_p90_abs": 0.5847243788807207,
+      "test_share_history_abs_gt_0.05": 0.22189148578241624
+    },
+    {
+      "groups": 324,
+      "column": "location_id",
+      "history_wmean": 0.03217983200178261,
+      "history_p50_abs": 0.11653743249539866,
+      "history_p90_abs": 0.35976797691688295,
+      "known_wmean": 0.07764547061398043,
+      "known_p50_abs": 0.08251308850309313,
+      "known_p90_abs": 0.29162431169890085,
+      "pctr_p50_wmean": -0.009429688851600585,
+      "pctr_p50_p50_abs": 0.0300975,
+      "pctr_p50_p90_abs": 0.15157199999999998,
+      "views_p50_wmean": -16.988782723547157,
+      "views_p50_p50_abs": 43.5,
+      "views_p50_p90_abs": 190.49999999999994,
+      "hours_miss_wmean": 0.0025949031809128194,
+      "hours_miss_p50_abs": 0.14655334454869576,
+      "hours_miss_p90_abs": 0.4520951970460592,
+      "gap_miss_wmean": 0.0005208194420652994,
+      "gap_miss_p50_abs": 0.1491670523098123,
+      "gap_miss_p90_abs": 0.4537221707405113,
+      "gap_p50_wmean": 0.003891460409508007,
+      "gap_p50_p50_abs": 0.4441860710949038,
+      "gap_p50_p90_abs": 1.4972400670827524,
+      "test_share_history_abs_gt_0.05": 0.6726371226089153
+    }
+  ],
+  "categorical_probe": {
+    "A": {
+      "n_category": 42,
+      "n_location": 1062,
+      "known_location_score": 0.08459780884958971,
+      "unknown_location_score": 0.06599209396897004,
+      "nan_location_score": 0.06599209396897004,
+      "unknown_location_equals_nan": true,
+      "unknown_category_score": 0.08006936469502746,
+      "nan_category_score": 0.08006936469502746,
+      "unknown_category_equals_nan": true,
+      "location_codes": {
+        "known": 0,
+        "unknown": -1,
+        "nan": -1
+      },
+      "plain_frame_error": "train and valid dataset categorical_feature do not match.",
+      "test_location_unseen_rows": 0.035268345664494424,
+      "test_category_unseen_rows": 0.0,
+      "day4_location_unseen_rows": 0.033018918973239476,
+      "day3_location_unseen_rows": 0.028593744531794335
+    },
+    "B": {
+      "n_category": 42,
+      "n_location": 1218,
+      "known_location_score": 0.09211046139057918,
+      "unknown_location_score": 0.0737945357030555,
+      "nan_location_score": 0.0737945357030555,
+      "unknown_location_equals_nan": true,
+      "unknown_category_score": 0.08093655851971378,
+      "nan_category_score": 0.08093655851971378,
+      "unknown_category_equals_nan": true,
+      "location_codes": {
+        "known": 0,
+        "unknown": -1,
+        "nan": -1
+      },
+      "plain_frame_error": "train and valid dataset categorical_feature do not match.",
+      "test_location_unseen_rows": 0.02715509497443938,
+      "test_category_unseen_rows": 0.0,
+      "day4_location_unseen_rows": 0.02500112088384397,
+      "day3_location_unseen_rows": 0.0
+    }
+  },
+  "segment_ndcg_published": {
+    "A": {
+      "no_history": 0.2582552049271237,
+      "history": 0.2827956112899152,
+      "recent": 0.3040759324646741,
+      "n": {
+        "no_history": 927,
+        "history": 2920,
+        "recent": 2091
+      }
+    },
+    "B": {
+      "no_history": 0.27514283278920787,
+      "history": 0.2913064570112323,
+      "recent": 0.29713034985923015,
+      "n": {
+        "no_history": 1013,
+        "history": 2971,
+        "recent": 2413
+      }
+    }
+  },
+  "ks_sample_cap": 400000,
+  "ks_seed": 2026
+}

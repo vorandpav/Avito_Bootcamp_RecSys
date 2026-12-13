@@ -1,0 +1,27 @@
+{
+  "params": {
+    "objective": "regression",
+    "learning_rate": 0.02,
+    "num_leaves": 31,
+    "lambda_l2": 1.0,
+    "seed": 2026,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 4,
+    "verbosity": -1
+  },
+  "num_boost_round": 3000,
+  "early_stopping": 100,
+  "splits": {
+    "A": {
+      "best_iteration": 212,
+      "training_seconds": 21.76291280001169,
+      "model_path": "model_A.txt"
+    },
+    "B": {
+      "best_iteration": 202,
+      "training_seconds": 27.813927199982572,
+      "model_path": "model_B.txt"
+    }
+  }
+}

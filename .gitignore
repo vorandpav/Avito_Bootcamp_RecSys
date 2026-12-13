@@ -1,0 +1,20 @@
+/data/
+/.venv/
+__pycache__/
+*.py[cod]
+.idea/
+*.zip
+AGENTS.md
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Experiment intermediates (keep results.md, metrics.csv, train_log.json, model_*.txt)
+experiments/**/artifacts/*.pkl
+experiments/**/artifacts/*.npy
+experiments/**/artifacts/*.pt
+experiments/**/artifacts/predictions/
+
+# Submission rebuildables
+submission_*/artifacts/
+submission_*/submission.csv

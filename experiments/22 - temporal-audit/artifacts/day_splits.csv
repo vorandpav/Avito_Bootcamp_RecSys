@@ -1,0 +1,3 @@
+split,day_splits,day_threshold_min,day_threshold_max,best_iteration,n_features
+A,6,1.0000000180025095e-35,1.5000000000000002,-1,32
+B,11,1.0000000180025095e-35,2.5000000000000004,-1,32

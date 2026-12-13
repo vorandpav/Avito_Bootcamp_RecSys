@@ -1,0 +1,39 @@
+{
+  "age_order_day_inversions": 0,
+  "rows": 3241272,
+  "share_with_past": 0.2133165621398019,
+  "share_past_from_earlier_day": 0.050326538470082116,
+  "share_with_later_day_in_file": 0.07481383851771774,
+  "by_day": {
+    "0": {
+      "share_with_past": 0.17126133228788357,
+      "share_past_from_earlier_day": 0.0,
+      "share_with_later_day_in_file": 0.13719661492551888,
+      "share_item_also_on_earlier_day": 0.0
+    },
+    "1": {
+      "share_with_past": 0.19520170458476113,
+      "share_past_from_earlier_day": 0.03450677268052411,
+      "share_with_later_day_in_file": 0.09683603364279664,
+      "share_item_also_on_earlier_day": 0.0541998920798609
+    },
+    "2": {
+      "share_with_past": 0.20837163466586966,
+      "share_past_from_earlier_day": 0.05651903488719618,
+      "share_with_later_day_in_file": 0.07969692808504107,
+      "share_item_also_on_earlier_day": 0.08037867834150518
+    },
+    "3": {
+      "share_with_past": 0.23293681219914927,
+      "share_past_from_earlier_day": 0.07403035788710124,
+      "share_with_later_day_in_file": 0.055092470340452476,
+      "share_item_also_on_earlier_day": 0.10553358552035047
+    },
+    "4": {
+      "share_with_past": 0.26247389113666897,
+      "share_past_from_earlier_day": 0.0914532993409203,
+      "share_with_later_day_in_file": 0.0,
+      "share_item_also_on_earlier_day": 0.13759351649863716
+    }
+  }
+}

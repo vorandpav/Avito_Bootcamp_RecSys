@@ -1,0 +1,256 @@
+{
+  "params": {
+    "objective": "regression",
+    "learning_rate": 0.02,
+    "num_leaves": 31,
+    "lambda_l2": 1.0,
+    "seed": 2026,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 4,
+    "verbosity": -1
+  },
+  "num_boost_round": 3000,
+  "early_stopping": 100,
+  "seed": 2026,
+  "variants": {
+    "all": {
+      "columns": [
+        "pctr",
+        "price",
+        "item_age_days",
+        "user_known",
+        "user_history_present",
+        "user_views_7d",
+        "user_item_views_7d",
+        "user_logcat_views_7d",
+        "user_logcat_view_share_7d",
+        "user_item_hours_since_view",
+        "user_logcat_hours_since_view",
+        "user_logcat_median_view_price_7d",
+        "price_vs_user_logcat_median_7d",
+        "day",
+        "pctr_rank",
+        "price_rank",
+        "pctr_z",
+        "price_z",
+        "query_len",
+        "title_len",
+        "token_overlap",
+        "char_overlap",
+        "category",
+        "location_id",
+        "word_tfidf",
+        "bm25",
+        "char_tfidf"
+      ],
+      "splits": {
+        "A": {
+          "best_iteration": 160,
+          "training_seconds": 18.51516830001492,
+          "model_path": "model_A_all.txt"
+        },
+        "B": {
+          "best_iteration": 185,
+          "training_seconds": 27.30699300003471,
+          "model_path": "model_B_all.txt"
+        }
+      }
+    },
+    "ce": {
+      "columns": [
+        "pctr",
+        "price",
+        "item_age_days",
+        "user_known",
+        "user_history_present",
+        "user_views_7d",
+        "user_item_views_7d",
+        "user_logcat_views_7d",
+        "user_logcat_view_share_7d",
+        "user_item_hours_since_view",
+        "user_logcat_hours_since_view",
+        "user_logcat_median_view_price_7d",
+        "price_vs_user_logcat_median_7d",
+        "day",
+        "pctr_rank",
+        "price_rank",
+        "pctr_z",
+        "price_z",
+        "query_len",
+        "title_len",
+        "token_overlap",
+        "char_overlap",
+        "category",
+        "location_id",
+        "word_tfidf",
+        "bm25",
+        "char_tfidf",
+        "ce_logit"
+      ],
+      "splits": {
+        "A": {
+          "best_iteration": 154,
+          "training_seconds": 18.05116309999721,
+          "model_path": "model_A_ce.txt"
+        },
+        "B": {
+          "best_iteration": 168,
+          "training_seconds": 24.75039410003228,
+          "model_path": "model_B_ce.txt"
+        }
+      }
+    },
+    "ce_list": {
+      "columns": [
+        "pctr",
+        "price",
+        "item_age_days",
+        "user_known",
+        "user_history_present",
+        "user_views_7d",
+        "user_item_views_7d",
+        "user_logcat_views_7d",
+        "user_logcat_view_share_7d",
+        "user_item_hours_since_view",
+        "user_logcat_hours_since_view",
+        "user_logcat_median_view_price_7d",
+        "price_vs_user_logcat_median_7d",
+        "day",
+        "pctr_rank",
+        "price_rank",
+        "pctr_z",
+        "price_z",
+        "query_len",
+        "title_len",
+        "token_overlap",
+        "char_overlap",
+        "category",
+        "location_id",
+        "word_tfidf",
+        "bm25",
+        "char_tfidf",
+        "ce_logit",
+        "ce_rank",
+        "ce_z",
+        "ce_gap",
+        "ce_minmax"
+      ],
+      "splits": {
+        "A": {
+          "best_iteration": 184,
+          "training_seconds": 21.325571199995466,
+          "model_path": "model_A_ce_list.txt"
+        },
+        "B": {
+          "best_iteration": 243,
+          "training_seconds": 34.042760500044096,
+          "model_path": "model_B_ce_list.txt"
+        }
+      }
+    },
+    "context": {
+      "columns": [
+        "pctr",
+        "price",
+        "item_age_days",
+        "user_known",
+        "user_history_present",
+        "user_views_7d",
+        "user_item_views_7d",
+        "user_logcat_views_7d",
+        "user_logcat_view_share_7d",
+        "user_item_hours_since_view",
+        "user_logcat_hours_since_view",
+        "user_logcat_median_view_price_7d",
+        "price_vs_user_logcat_median_7d",
+        "day",
+        "pctr_rank",
+        "price_rank",
+        "pctr_z",
+        "price_z",
+        "query_len",
+        "title_len",
+        "token_overlap",
+        "char_overlap",
+        "category",
+        "location_id",
+        "word_tfidf",
+        "bm25",
+        "char_tfidf",
+        "bm25_rank",
+        "bm25_z",
+        "bm25_gap",
+        "bm25_cat_rank",
+        "bm25_cat_gap",
+        "pctr_vs_best_bm25"
+      ],
+      "splits": {
+        "A": {
+          "best_iteration": 186,
+          "training_seconds": 22.820949899964035,
+          "model_path": "model_A_context.txt"
+        },
+        "B": {
+          "best_iteration": 203,
+          "training_seconds": 29.765654899994843,
+          "model_path": "model_B_context.txt"
+        }
+      }
+    },
+    "ce_context": {
+      "columns": [
+        "pctr",
+        "price",
+        "item_age_days",
+        "user_known",
+        "user_history_present",
+        "user_views_7d",
+        "user_item_views_7d",
+        "user_logcat_views_7d",
+        "user_logcat_view_share_7d",
+        "user_item_hours_since_view",
+        "user_logcat_hours_since_view",
+        "user_logcat_median_view_price_7d",
+        "price_vs_user_logcat_median_7d",
+        "day",
+        "pctr_rank",
+        "price_rank",
+        "pctr_z",
+        "price_z",
+        "query_len",
+        "title_len",
+        "token_overlap",
+        "char_overlap",
+        "category",
+        "location_id",
+        "word_tfidf",
+        "bm25",
+        "char_tfidf",
+        "ce_logit",
+        "ce_rank",
+        "ce_z",
+        "ce_gap",
+        "ce_minmax",
+        "bm25_rank",
+        "bm25_z",
+        "bm25_gap",
+        "bm25_cat_rank",
+        "bm25_cat_gap",
+        "pctr_vs_best_bm25"
+      ],
+      "splits": {
+        "A": {
+          "best_iteration": 187,
+          "training_seconds": 24.551335000025574,
+          "model_path": "model_A_ce_context.txt"
+        },
+        "B": {
+          "best_iteration": 263,
+          "training_seconds": 37.03669350000564,
+          "model_path": "model_B_ce_context.txt"
+        }
+      }
+    }
+  }
+}

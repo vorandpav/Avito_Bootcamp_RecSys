@@ -1,0 +1,266 @@
+{
+  "params": {
+    "objective": "regression",
+    "learning_rate": 0.02,
+    "num_leaves": 31,
+    "lambda_l2": 1.0,
+    "seed": 2026,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 4,
+    "verbosity": -1
+  },
+  "num_boost_round": 3000,
+  "early_stopping": 100,
+  "seed": 2026,
+  "variants": {
+    "base": {
+      "columns": [
+        "pctr",
+        "price",
+        "item_age_days",
+        "user_known",
+        "user_history_present",
+        "user_views_7d",
+        "user_item_views_7d",
+        "user_logcat_views_7d",
+        "user_logcat_view_share_7d",
+        "user_item_hours_since_view",
+        "user_logcat_hours_since_view",
+        "user_logcat_median_view_price_7d",
+        "price_vs_user_logcat_median_7d",
+        "day",
+        "pctr_rank",
+        "price_rank",
+        "pctr_z",
+        "price_z",
+        "query_len",
+        "title_len",
+        "token_overlap",
+        "char_overlap",
+        "category",
+        "location_id"
+      ],
+      "splits": {
+        "A": {
+          "best_iteration": 208,
+          "training_seconds": 22.044964300002903,
+          "model_path": "model_A_base.txt"
+        },
+        "B": {
+          "best_iteration": 190,
+          "training_seconds": 26.16763089998858,
+          "model_path": "model_B_base.txt"
+        }
+      }
+    },
+    "word": {
+      "columns": [
+        "pctr",
+        "price",
+        "item_age_days",
+        "user_known",
+        "user_history_present",
+        "user_views_7d",
+        "user_item_views_7d",
+        "user_logcat_views_7d",
+        "user_logcat_view_share_7d",
+        "user_item_hours_since_view",
+        "user_logcat_hours_since_view",
+        "user_logcat_median_view_price_7d",
+        "price_vs_user_logcat_median_7d",
+        "day",
+        "pctr_rank",
+        "price_rank",
+        "pctr_z",
+        "price_z",
+        "query_len",
+        "title_len",
+        "token_overlap",
+        "char_overlap",
+        "category",
+        "location_id",
+        "word_tfidf"
+      ],
+      "splits": {
+        "A": {
+          "best_iteration": 229,
+          "training_seconds": 21.525239699985832,
+          "model_path": "model_A_word.txt"
+        },
+        "B": {
+          "best_iteration": 214,
+          "training_seconds": 27.749647699994966,
+          "model_path": "model_B_word.txt"
+        }
+      }
+    },
+    "bm25": {
+      "columns": [
+        "pctr",
+        "price",
+        "item_age_days",
+        "user_known",
+        "user_history_present",
+        "user_views_7d",
+        "user_item_views_7d",
+        "user_logcat_views_7d",
+        "user_logcat_view_share_7d",
+        "user_item_hours_since_view",
+        "user_logcat_hours_since_view",
+        "user_logcat_median_view_price_7d",
+        "price_vs_user_logcat_median_7d",
+        "day",
+        "pctr_rank",
+        "price_rank",
+        "pctr_z",
+        "price_z",
+        "query_len",
+        "title_len",
+        "token_overlap",
+        "char_overlap",
+        "category",
+        "location_id",
+        "bm25"
+      ],
+      "splits": {
+        "A": {
+          "best_iteration": 157,
+          "training_seconds": 18.158158000034746,
+          "model_path": "model_A_bm25.txt"
+        },
+        "B": {
+          "best_iteration": 181,
+          "training_seconds": 25.426652399997693,
+          "model_path": "model_B_bm25.txt"
+        }
+      }
+    },
+    "char": {
+      "columns": [
+        "pctr",
+        "price",
+        "item_age_days",
+        "user_known",
+        "user_history_present",
+        "user_views_7d",
+        "user_item_views_7d",
+        "user_logcat_views_7d",
+        "user_logcat_view_share_7d",
+        "user_item_hours_since_view",
+        "user_logcat_hours_since_view",
+        "user_logcat_median_view_price_7d",
+        "price_vs_user_logcat_median_7d",
+        "day",
+        "pctr_rank",
+        "price_rank",
+        "pctr_z",
+        "price_z",
+        "query_len",
+        "title_len",
+        "token_overlap",
+        "char_overlap",
+        "category",
+        "location_id",
+        "char_tfidf"
+      ],
+      "splits": {
+        "A": {
+          "best_iteration": 305,
+          "training_seconds": 26.51013170002261,
+          "model_path": "model_A_char.txt"
+        },
+        "B": {
+          "best_iteration": 253,
+          "training_seconds": 30.81794949999312,
+          "model_path": "model_B_char.txt"
+        }
+      }
+    },
+    "word_bm25": {
+      "columns": [
+        "pctr",
+        "price",
+        "item_age_days",
+        "user_known",
+        "user_history_present",
+        "user_views_7d",
+        "user_item_views_7d",
+        "user_logcat_views_7d",
+        "user_logcat_view_share_7d",
+        "user_item_hours_since_view",
+        "user_logcat_hours_since_view",
+        "user_logcat_median_view_price_7d",
+        "price_vs_user_logcat_median_7d",
+        "day",
+        "pctr_rank",
+        "price_rank",
+        "pctr_z",
+        "price_z",
+        "query_len",
+        "title_len",
+        "token_overlap",
+        "char_overlap",
+        "category",
+        "location_id",
+        "word_tfidf",
+        "bm25"
+      ],
+      "splits": {
+        "A": {
+          "best_iteration": 157,
+          "training_seconds": 18.169840199989267,
+          "model_path": "model_A_word_bm25.txt"
+        },
+        "B": {
+          "best_iteration": 173,
+          "training_seconds": 25.36015830002725,
+          "model_path": "model_B_word_bm25.txt"
+        }
+      }
+    },
+    "all": {
+      "columns": [
+        "pctr",
+        "price",
+        "item_age_days",
+        "user_known",
+        "user_history_present",
+        "user_views_7d",
+        "user_item_views_7d",
+        "user_logcat_views_7d",
+        "user_logcat_view_share_7d",
+        "user_item_hours_since_view",
+        "user_logcat_hours_since_view",
+        "user_logcat_median_view_price_7d",
+        "price_vs_user_logcat_median_7d",
+        "day",
+        "pctr_rank",
+        "price_rank",
+        "pctr_z",
+        "price_z",
+        "query_len",
+        "title_len",
+        "token_overlap",
+        "char_overlap",
+        "category",
+        "location_id",
+        "word_tfidf",
+        "bm25",
+        "char_tfidf"
+      ],
+      "splits": {
+        "A": {
+          "best_iteration": 166,
+          "training_seconds": 19.09539470000891,
+          "model_path": "model_A_all.txt"
+        },
+        "B": {
+          "best_iteration": 203,
+          "training_seconds": 29.623110199987423,
+          "model_path": "model_B_all.txt"
+        }
+      }
+    }
+  }
+}

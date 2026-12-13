@@ -1,0 +1,32 @@
+{
+  "A": {
+    "positive_searches": 5938,
+    "rows": 201847,
+    "top50_pairs": 201642,
+    "searches_longer_than_50": 11,
+    "mean_list_size": 33.99242169080498,
+    "positive_items_in_top50": 0.9999144568006844,
+    "gain_in_top50": 0.9999182605852542,
+    "baseline_ndcg": 0.2802416100464556,
+    "ceiling_ndcg": 0.9999348513291959,
+    "contact_searches": 241,
+    "contact_items_in_top50": 1.0,
+    "contact_ceiling_ndcg": 1.0,
+    "contact_baseline_ndcg": 0.3513440892740032
+  },
+  "B": {
+    "positive_searches": 6397,
+    "rows": 214698,
+    "top50_pairs": 214489,
+    "searches_longer_than_50": 11,
+    "mean_list_size": 33.562294825699546,
+    "positive_items_in_top50": 0.9995261786306563,
+    "gain_in_top50": 0.999548906097286,
+    "baseline_ndcg": 0.2844924375601821,
+    "ceiling_ndcg": 0.9997227285267362,
+    "contact_searches": 281,
+    "contact_items_in_top50": 1.0,
+    "contact_ceiling_ndcg": 1.0,
+    "contact_baseline_ndcg": 0.33327214550545536
+  }
+}
